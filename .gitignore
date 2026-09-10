@@ -1,0 +1,16 @@
+# 원본 응답 데이터 — 연락처 등 개인정보 포함, 절대 커밋 금지
+*.csv
+*.xlsx
+*.xls
+data/
+raw/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
